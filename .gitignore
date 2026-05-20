@@ -1,0 +1,45 @@
+# ISO do Windows e drivers Dell (~11 GB) — baixar localmente (ver LEIA-ME.md)
+# GitHub rejeita arquivos > 100 MB
+files/
+!files/.gitkeep
+!files/README.md
+
+# Imagens de disco e instaladores
+*.iso
+*.ISO
+*.img
+*.dmg
+*.exe
+*.EXE
+*.msi
+*.cab
+*.wim
+
+# Arquivos compactados grandes (firmware, pacotes Dell)
+*.zip
+*.7z
+*.rar
+
+# Logs e temporários de gravação USB
+*.log
+*.tmp
+/tmp/
+
+# Sistema e editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+*.swp
+.vscode/
+.idea/
+*.code-workspace
+
+# Python / pip (instalação local do WoeUSB-ng)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
